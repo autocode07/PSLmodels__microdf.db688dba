@@ -1,0 +1,17 @@
+# Book settings
+title: microdf documentation
+author: Max Ghenis
+logo: microdf_logo.png
+
+launch_buttons:
+  colab_url: "https://colab.research.google.com"
+
+repository:
+  url: https://github.com/PSLmodels/microdf
+  branch: master
+  path_to_book: docs
+
+html:
+  use_edit_page_button  : true
+  use_repository_button : true
+  use_issues_button     : true

@@ -1,0 +1,16 @@
+name: microdf
+channels:
+- conda-forge
+dependencies:
+- codecov
+- flake8
+- matplotlib
+- numpy
+- pandas
+- pip
+- pytest
+- seaborn
+- setuptools
+- pip:
+  - matplotlib-label-lines
+  - jupyter-book
