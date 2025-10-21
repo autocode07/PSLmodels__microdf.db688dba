@@ -178,9 +178,9 @@ class MicroDataFrame(pd.DataFrame):
         self[column]._init_micro(weights=self.weights)
 
     def _link_all_weights(self):
+        """TODO: Implement this function"""
         for column in self.columns:
-            if column != self.weight_col:
-                self._link_weights(column)
+            self._link_weights(column)
 
     def set_weights(self, weights):
         """Sets the weights for the MicroDataFrame. If a
