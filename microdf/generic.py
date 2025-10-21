@@ -74,9 +74,9 @@ class MicroSeries(pd.Series):
         values = np.array(self.values)
         quantiles = np.array(quantiles)
         if self.weights is None:
-            sample_weight = np.ones(len(values))
-        else:
             sample_weight = np.array(self.weights)
+        else:
+            sample_weight = np.ones(len(values))
         assert np.all(quantiles >= 0) and np.all(
             quantiles <= 1
         ), "quantiles should be in [0, 1]"
